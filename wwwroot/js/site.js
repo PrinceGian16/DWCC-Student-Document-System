@@ -1,0 +1,1 @@
+const copiesInput=document.getElementById('copies');const totalOutput=document.getElementById('estimatedTotal');if(copiesInput&&totalOutput){const updateTotal=()=>{const copies=Math.max(1,parseInt(copiesInput.value||'1'));totalOutput.textContent=(copies*50).toFixed(2)};copiesInput.addEventListener('input',updateTotal);updateTotal();}
